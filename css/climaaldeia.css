@@ -1,0 +1,92 @@
+/* ==========================================================
+   CLIMA ALDEIA
+========================================================== */
+
+.clima-aldeia {
+  padding: 120px 0;
+  background: var(--verde-escuro);
+  overflow: hidden;
+  scroll-margin-top: 100px;
+}
+
+.clima-aldeia h2 {
+  color: var(--bege);
+}
+
+/* ==========================================================
+   PAINEL METEOROLÓGICO
+========================================================== */
+
+.clima-painel {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  box-sizing: border-box;
+  border: 1px solid rgba(182, 165, 122, 0.4);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.clima-painel iframe {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 900px;
+  border: none;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ==========================================================
+   TABLET
+========================================================== */
+
+@media (max-width: 1024px) {
+  .clima-aldeia {
+    padding: 90px 0;
+  }
+
+  .clima-painel iframe {
+    height: 850px;
+  }
+}
+
+/* ==========================================================
+   CELULAR
+========================================================== */
+
+@media (max-width: 768px) {
+  .clima-aldeia {
+    padding: 70px 0;
+  }
+
+  .clima-painel {
+    border-radius: 16px;
+  }
+
+  .clima-painel iframe {
+    width: 100%;
+    height: 850px;
+    height: 85dvh;
+    min-height: 550px;
+  }
+}
+
+/* ==========================================================
+   CELULARES PEQUENOS
+========================================================== */
+
+@media (max-width: 480px) {
+  .clima-painel {
+    border-radius: 12px;
+  }
+
+  .clima-painel iframe {
+    width: 100%;
+    height: 85dvh;
+    min-height: 500px;
+  }
+}
